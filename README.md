@@ -1,9 +1,9 @@
-Customer Shopping Behavior Analysis
-Overview
+**Customer Shopping Behavior Analysis**
+**Overview**
 
 This project demonstrates an end-to-end Data Analytics workflow, transforming raw retail transaction data into actionable business insights. The analysis covers data collection, cleaning, exploratory data analysis (EDA), SQL-based querying, dashboard development, and business reporting to identify customer purchasing patterns, sales trends, and key performance indicators (KPIs).
 
-Dataset
+**Dataset**
 
 The dataset contains customer shopping transactions, including:
 
@@ -90,7 +90,7 @@ Refresh data connections.
 Explore interactive reports and dashboards.
 Project Outcomes
 
-✅ Data Cleaning & Transformation
+ ✅ Data Cleaning & Transformation
  ✅ Exploratory Data Analysis (EDA)
  ✅ PostgreSQL Database Analysis
  ✅ SQL Query Development
